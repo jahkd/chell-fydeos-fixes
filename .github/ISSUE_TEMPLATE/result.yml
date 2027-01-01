@@ -1,0 +1,42 @@
+name: Result or problem
+description: Tell me if the fix worked on your Chromebook, or what went wrong.
+body:
+  - type: markdown
+    attributes:
+      value: Report a security problem privately, as SECURITY.md describes.
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Everything works
+        - Some parts work
+        - It does not work
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Machine
+      placeholder: HP Chromebook 13 G1, Core m3-6Y30
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: FydeOS version
+      placeholder: v23.2
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What did you do, and what did you hear?
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: Paste chell-audio-report.txt from Downloads. Read it first, and remove anything that you do not want to share.
+      render: text

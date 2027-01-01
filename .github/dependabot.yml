@@ -1,0 +1,8 @@
+# Dependabot keeps the GitHub Actions of this repo up to date.
+# The script itself has no packages to update.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
